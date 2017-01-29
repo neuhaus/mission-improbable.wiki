@@ -18,4 +18,4 @@
 * reboot
 * dnf update
 * dnf install java-1.8.0-openjdk android-tools openssl-devel
-
+* dnf install torsocks
